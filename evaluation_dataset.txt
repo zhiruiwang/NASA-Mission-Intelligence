@@ -1,0 +1,39 @@
+# NASA Mission Intelligence - Evaluation Dataset
+# Sample questions used for testing, with expected responses the system should provide.
+# At least 5 mission-relevant questions spanning: overview, emergency, disaster analysis, crew, technical, timeline.
+
+# ---------------------------------------------------------------------------
+# 1. Overview
+# ---------------------------------------------------------------------------
+Question: What was the Apollo 11 mission and when did it take place?
+Expected response: The system should state that Apollo 11 was the first crewed mission to land humans on the Moon. It should cite July 1969 (e.g., launch July 16, 1969; lunar landing July 20, 1969). Responses should reference the retrieved documents (e.g., mission reports, transcripts, or NTRS/NASA archives) and avoid making up dates or facts not in the context.
+
+# ---------------------------------------------------------------------------
+# 2. Emergency
+# ---------------------------------------------------------------------------
+Question: What happened during the Apollo 13 mission and how did the crew and ground control respond to the emergency?
+Expected response: The system should describe the oxygen tank failure or explosion and the resulting loss of cabin power and other effects. It should explain how the crew and ground control responded (e.g., using the Lunar Module as a lifeboat, power-down procedures, trajectory corrections, and safe return). Answers should be grounded in the retrieved context (e.g., PAO or technical transcripts) and cite sources where possible.
+
+# ---------------------------------------------------------------------------
+# 3. Disaster analysis
+# ---------------------------------------------------------------------------
+Question: What caused the Challenger space shuttle disaster and what were the main findings?
+Expected response: The system should address the cause of the STS-51L Challenger accident (e.g., O-ring failure in the solid rocket booster, cold weather) and summarize main findings from official investigations or reports. It should rely on retrieved Challenger-related documents (e.g., mission audio transcripts or reports) and indicate if the context does not contain certain details.
+
+# ---------------------------------------------------------------------------
+# 4. Crew
+# ---------------------------------------------------------------------------
+Question: Who were the crew members of the Apollo 11 mission?
+Expected response: The system should name the Apollo 11 crew (e.g., Neil Armstrong, Buzz Aldrin, Michael Collins) and ideally their roles (e.g., commander, lunar module pilot, command module pilot) as stated in the retrieved documents. If the context does not list all names, the response should say so rather than invent names.
+
+# ---------------------------------------------------------------------------
+# 5. Technical
+# ---------------------------------------------------------------------------
+Question: What were the main technical objectives or systems used during the Apollo 11 lunar landing?
+Expected response: The system should describe technical aspects from the retrieved context, such as the Lunar Module, descent and landing systems, flight plan procedures, or mission objectives (e.g., EVA, samples, experiments). Responses should cite the source documents (e.g., flight plan, technical transcripts, or mission reports) and avoid unsupported technical claims.
+
+# ---------------------------------------------------------------------------
+# 6. Timeline
+# ---------------------------------------------------------------------------
+Question: What was the sequence of key events during the Apollo 13 mission from the accident to splashdown?
+Expected response: The system should outline the timeline of events after the accident (e.g., tank failure, declaration of emergency, use of LM, burns, re-entry, splashdown) in an order consistent with the retrieved context. It should cite mission transcripts or reports and indicate uncertainty where the context is unclear or incomplete.
